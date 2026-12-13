@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-outfit);
+}
+
 @theme {
   --color-theme-blue-500: hsl(215, 51%, 70%);
   --color-theme-cyan-400: hsl(178, 100%, 50%);
@@ -7,6 +11,4 @@
   --color-theme-blue-900: hsl(216, 50%, 16%);
   --color-theme-blue-800: hsl(215, 32%, 27%);
   --color-theme-white: hsl(0, 0%, 100%);
-
-  --font-outfit: "Outfit", "sans-serif";
 }
